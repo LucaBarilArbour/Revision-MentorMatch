@@ -170,8 +170,24 @@ namespace MentorMatch.Data
                 // DEMANDES TERMINÉES (date fin dépassée)
                 // ========================================
 
-                // TODO: Une demande terminée sans mentor
-                // TODO: Ajouter une demande terminée avec mentor (ex.: complétée par Marc)
+                new DemandeMentorat
+                {
+                    Titre = "Introduction en base de donnée",
+                    Description = "Je veut apprendre comment faire des vue",
+                    NumeroEtudiant = "4214554",
+                    Domaine = DomaineCompetence.BasesDeDonnees,
+                    DateFin = dateAujourdhui.AddDays(-3),
+                    EtudiantMentorId = null
+                },
+                new DemandeMentorat
+                {
+                    Titre = "Introduction en base de donnée",
+                    Description = "Je veut apprendre comment faire des procedure",
+                    NumeroEtudiant = "4213554",
+                    Domaine = DomaineCompetence.BasesDeDonnees,
+                    DateFin = dateAujourdhui.AddDays(-3),
+                    EtudiantMentorId = mentors[1].Id
+                },
 
                 // ========================================
                 // DEMANDES EN COURS (actives avec mentor assigné)
@@ -179,6 +195,43 @@ namespace MentorMatch.Data
 
                 // TODO: Créer 2 demandes en cours avec le même mentor assigné (ex.: assignées à Sophie)
                 // TODO: Créer 2 autres demandes en cours avec différents mentor assignés
+                new DemandeMentorat
+                {
+                    Titre = "Introduction en base de donnée",
+                    Description = "Je veut apprendre comment faire des vue",
+                    NumeroEtudiant = "4214554",
+                    Domaine = DomaineCompetence.AppWindows,
+                    DateFin = dateAujourdhui.AddDays(30),
+                    EtudiantMentorId = mentors[0].Id
+                },
+                new DemandeMentorat
+                {
+                    Titre = "Introduction en application windows",
+                    Description = "Je veut apprendre comment faire des application sur windows ",
+                    NumeroEtudiant = "4213554",
+                    Domaine = DomaineCompetence.AppWindows,
+                    DateFin = dateAujourdhui.AddDays(24),
+                    EtudiantMentorId = mentors[0].Id
+                },
+                new DemandeMentorat
+                {
+                    Titre = "Introduction en securite client serveur",
+                    Description = "Je veut apprendre comment proteger mon application client serveur",
+                    NumeroEtudiant = "4213554",
+                    Domaine = DomaineCompetence.SecuriteClientServeur,
+                    DateFin = dateAujourdhui.AddDays(21),
+                    EtudiantMentorId = mentors[2].Id
+                },
+                new DemandeMentorat
+                {
+                    Titre = "Introduction en logique de prog",
+                    Description = "Je veut apprendre la logique de prog",
+                    NumeroEtudiant = "4213854",
+                    Domaine = DomaineCompetence.BasesDeDonnees,
+                    DateFin = dateAujourdhui.AddDays(8),
+                    EtudiantMentorId = mentors[3].Id
+                }
+
 
 
             };
